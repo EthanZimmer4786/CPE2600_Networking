@@ -1,0 +1,20 @@
+0: open 100
+100: balance
+100: withdraw 1000
+100: withdraw 100000
+100: deposit 100
+100: balance
+100: open 123
+123: balance
+123: withdtaw 200
+123: balance
+123: withdraw 200
+123: balance
+0: open 500
+500: balance
+500: withdraw 100
+500: withdraw 100
+500: deposit 10000000
+500: open 100
+100: balance
+100: quit
